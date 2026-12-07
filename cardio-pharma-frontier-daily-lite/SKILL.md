@@ -3,21 +3,21 @@ name: cardio-pharma-frontier-daily-lite
 display_name: 心血管相关医药前沿日报（Integrated Lite）
 display_name_en: Cardiovascular Pharma Frontier Daily (Integrated Lite)
 description: 生成一份发给用户的晨间日报，顺序固定为：既有「X 每日简报」、接着《医药MNC动态每日简报》、仅在命中时附加生日提醒。MNC 不设固定公司名单；发现后只保留较大、较重要的 MNC 新闻，并给每条入选产品写当日竞品附注。触发词：X 每日简报、晨间日报、心血管医药日报、医药前沿日报。
-description_zh: 0.9.5：发出的日报按顺序包含 X 每日简报、《医药MNC动态每日简报》，以及命中时的生日提醒。发现不设公司白名单；遴选侧重大型 MNC 的重要新闻。每条入选产品另起一行写当日竞品附注。空的 MNC 节与医学子节写「无」；生日未命中则整节省略。
-description_en: Version 0.9.5. Sent daily order is the existing X briefing, then the pharma MNC brief, then a birthday section only on a hit. Discovery is not a fixed company list; selection keeps larger MNC news. Each selected product gets a same-day competitor addendum from opened official pages.
+description_zh: 0.9.4：发出的日报按顺序包含 X 每日简报、《医药MNC动态每日简报》，以及命中时的生日提醒。发现不设公司白名单；遴选侧重大型 MNC 的重要新闻。每条入选产品另起一行写当日竞品附注。空的 MNC 节与医学子节写「无」；生日未命中则整节省略。
+description_en: Version 0.9.4. Sent daily order is the existing X briefing, then the pharma MNC brief, then a birthday section only on a hit. Discovery is not a fixed company list; selection keeps larger MNC news. Each selected product gets a same-day competitor addendum from opened official pages.
 examples_zh:
 - "生成今日晨间日报"
 - "按本技能写今天的发出稿：先 X 每日简报，再医药MNC三段报；没命中生日就不要生日节"
 examples_en:
 - "Generate today's sent daily: X briefing, then the MNC brief, birthday only on a hit"
 - "Draft today's focused MNC brief with a same-day competitor addendum on each selected product"
-version: 0.9.5
+version: 0.9.4
 version_name: integrated lite
 ---
 
 # 心血管相关医药前沿日报（Integrated Lite）
 
-版本：**0.9.5 integrated lite**。
+版本：**0.9.4 integrated lite**。
 
 个人制作、非官方的 Lite 技能包，供学习与交流。不依赖、不合并、不提及任何其他机器人或外部技能包作为信源或组成部分。
 
