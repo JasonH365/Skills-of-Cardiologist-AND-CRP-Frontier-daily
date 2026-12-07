@@ -1,4 +1,4 @@
-# 侧重领域与筛选规则（0.9.5 integrated lite）
+# 侧重领域与筛选规则（0.9.4 integrated lite）
 
 ## 零、信源硬约束
 
