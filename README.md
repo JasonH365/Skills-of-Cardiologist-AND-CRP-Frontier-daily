@@ -1,6 +1,6 @@
 # Skills-for-cardiologist-Frontier-Daily
 
-This version integrates information gathered via Grokbot with the "Cardiovascular & Pharmaceutical Frontiers" skill originally developed for the Workbuddy platform. By combining the specialized focus areas of both bots, this version offers a more comprehensive overview. Please note that both are "lite" versions created by an individual and are not official products; they are intended solely for personal learning and discussion.
+This is a personal, unofficial "lite" skill package focused on cardiovascular and pharmaceutical frontiers. It offers a comprehensive overview by integrating information from multiple specialized sources. This version is created by an individual and is not an official product; it is intended solely for personal learning and discussion.
 
 The key strengths of this skill include its broad scope, high degree of real-time updates, and the ability to filter out or consolidate redundant information.
 
@@ -23,7 +23,7 @@ All sources are provided with accompanying links.
 
 If there are sources that have been omitted, sources you would prefer to have excluded, or additional sources you would like to see included, please contact the author.
 
-此版本是基于workbuddy平台上发布的心血管医药前沿skill基础上，整合Grokbot下所得的信息来源。搜集两个bot所侧重的相关领域信息。此版本将更加全面。 两平台均为个人制作的lite版本，且均非官方版本。仅用于个人学习和交流。 
+此版本是个人制作的心血管医药前沿lite版本技能包，整合多个专业信源。此版本将更加全面。为个人制作的lite版本，且非官方版本。仅用于个人学习和交流。 
 
 此skill优点是信息面较全，实时性较高，并针对重复信息进行合并过滤。 
 
@@ -48,13 +48,13 @@ If there are sources that have been omitted, sources you would prefer to have ex
 
 ## 📦 Download / 下载
 
-**Latest Release / 最新版本:** [cardio-pharma-frontier-daily-lite 0.9.3 (integrated lite)](https://github.com/JasonH365/Skills-of-Cardiologist-AND-CRP-Frontier-daily/releases/tag/v0.9.3)
+**Latest Release / 最新版本:** [cardio-pharma-frontier-daily-lite 0.9.5 (integrated lite)](https://github.com/JasonH365/Skills-of-Cardiologist-AND-CRP-Frontier-daily/releases/tag/v0.9.5)
 
 Download the skill package directly:
-- **[⬇️ cardio-pharma-frontier-daily-lite-0.9.3.zip](https://github.com/JasonH365/Skills-of-Cardiologist-AND-CRP-Frontier-daily/releases/download/v0.9.3/cardio-pharma-frontier-daily-lite-0.9.3.zip)** (recommended / 推荐)
+- **[⬇️ cardio-pharma-frontier-daily-lite-0.9.5.zip](https://github.com/JasonH365/Skills-of-Cardiologist-AND-CRP-Frontier-daily/releases/download/v0.9.5/cardio-pharma-frontier-daily-lite-0.9.5.zip)** (recommended / 推荐)
 
 直接下载技能包：
-- **[⬇️ cardio-pharma-frontier-daily-lite-0.9.3.zip](https://github.com/JasonH365/Skills-of-Cardiologist-AND-CRP-Frontier-daily/releases/download/v0.9.3/cardio-pharma-frontier-daily-lite-0.9.3.zip)** (推荐)
+- **[⬇️ cardio-pharma-frontier-daily-lite-0.9.5.zip](https://github.com/JasonH365/Skills-of-Cardiologist-AND-CRP-Frontier-daily/releases/download/v0.9.5/cardio-pharma-frontier-daily-lite-0.9.5.zip)** (推荐)
 
 Other options / 其他方式:
 - Browse the [`cardio-pharma-frontier-daily-lite/`](https://github.com/JasonH365/Skills-of-Cardiologist-AND-CRP-Frontier-daily/tree/main/cardio-pharma-frontier-daily-lite) folder on GitHub
