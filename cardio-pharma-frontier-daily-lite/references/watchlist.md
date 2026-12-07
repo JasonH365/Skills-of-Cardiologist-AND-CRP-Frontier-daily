@@ -1,29 +1,25 @@
-# 默认监测企业名单（0.9.3）
+# 默认监测企业名单（0.9.4）
 
-本文件限定医学栏常规检索范围。用户在对话中提供的名单与本文件冲突时，以用户当次要求为准；临时增删仅本次生效，不改写本文件。
+本文件限定**医药 MNC 三段报**的常规检索范围（25 家）。用户在对话中提供的名单与本文件冲突时，以用户当次要求为准；临时增删仅本次生效，不改写本文件。
 
 企业**没有固定排序**，也不设「特别关注」优先级。名单只是检索范围，不降低或提高任一企业的入选门槛。
 
-## 重要变更（相对 0.9.1 / 0.9.2）
-
-**已剔除全部国内药企，医学栏不采、不写中国本土公司。**
-
-自默认名单移除：
-
-- 恒瑞医药
-- 华东医药
-- 百济神州（BeOne Medicines）
-- 信达生物
-
-上述四家即使出现窗口内新闻，默认也不写入本技能日报；用户当次明确要求扩围时除外。
+证券代码**仅以公告确认为准**；下列代码为常用确认值，缺失则留空、**不编造**。
 
 ## 海外药企（21 家）
 
-辉瑞（Pfizer）、默沙东（Merck & Co. / MSD，非 Merck KGaA，除非原文明确为所追踪主体）、罗氏（Roche）、诺华（Novartis）、阿斯利康（AstraZeneca）、强生（J&J）、百时美施贵宝（BMS）、赛诺菲（Sanofi）、吉利德（Gilead）、安进（Amgen）、武田（Takeda）、勃林格殷格翰（Boehringer Ingelheim）、第一三共（Daiichi Sankyo）、礼来（Eli Lilly）、GSK、Summit Therapeutics、再生元（Regeneron）、Alnylam Pharmaceuticals、Arrowhead Pharmaceuticals、Ionis Pharmaceuticals、Moderna。
+辉瑞（Pfizer）、默沙东（Merck & Co. / MSD，非 Merck KGaA，除非原文明确为所追踪主体）、罗氏（Roche，含 Genentech、Hoffmann-La Roche）、诺华（Novartis）、阿斯利康（AstraZeneca）、强生（J&J，含 Janssen）、百时美施贵宝（BMS）、赛诺菲（Sanofi）、吉利德（Gilead）、安进（Amgen）、武田（Takeda）、勃林格殷格翰（Boehringer Ingelheim）、第一三共（Daiichi Sankyo）、礼来（Eli Lilly）、GSK、Summit Therapeutics、再生元（Regeneron）、Alnylam Pharmaceuticals、Arrowhead Pharmaceuticals、Ionis Pharmaceuticals、Moderna。
+
+## 中资药企（4 家）
+
+- 恒瑞医药（证券代码以公告为准：SH 600276 / HK 01276）
+- 华东医药（证券代码以公告为准：SZ 000963）
+- 百济神州（BeOne Medicines）（**不编造**证券代码；以当次公告为准）
+- 信达生物（证券代码以公告为准：HK 01801）
 
 ## 使用规则
 
-1. 名单内企业与名单外新出现的**海外**心血管相关企业：前者不因在名单内而降低门槛；后者仅在用户当次要求扩围时写入医学栏。
-2. 名单内企业当日无符合「心血管 + 信源门槛」的更新时，该企业直接不出现；**不要**写「暂无」「未检索到」等占位。
-3. 同一企业的非心血管重大事件（如血液瘤、纯肿瘤适应症）**不写入医学栏**（例：阿可替尼一线套细胞淋巴瘤类条目剔除）。
-4. 商业化供货、日常回购、人事、园区等不属于新开临床 / 适应症申报 / BD·授权·并购的，不单列医学条目。
+1. 名单内企业一视同仁；名单外企业仅在用户当次要求扩围时写入 MNC。
+2. MNC 只收三类：新开临床、新增适应症/申报、商业交易（BD/许可/并购）。日常回购、人事、园区、单纯商业供货等不单列。
+3. 某企业当日无符合三类 + 信源门槛的更新时，该企业不出现在条目中；对应空节写「无」（整节层面），不要为单个企业写「暂无」「未检索到」。
+4. X 简报「医学」栏的选题与子节规则见 @references/focus-and-rules.md 与 @references/report-template.md；**不要**把 MNC 三节整段折叠进发出的 X 简报。
